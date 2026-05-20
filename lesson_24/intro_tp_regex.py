@@ -2,7 +2,7 @@ import re
 text = "Hello Alwalaa 1213"
 
 
-a = re.findall(r"\d+",text)
+a = re.findall(r"[0-9a-zA-Z]+",text)
 
 print(a)
 
